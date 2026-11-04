@@ -1,10 +1,10 @@
 {
     "songId": "goodrage",
     "songName": "GOODRAGE",
-    "composer": "ebimayo",
-    "bpm": 888,
-    "duration": 810,
-    "jacket": "test.png",
+    "composer": "EBIMAYO",
+    "bpm": 222,
+    "duration": 120,
+    "jacket": "goodrage.png",
     "previewStart": 0.0,
     "previewDuration": 0.0
 }

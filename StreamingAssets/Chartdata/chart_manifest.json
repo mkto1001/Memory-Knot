@@ -1,9 +1,10 @@
 {
-    "version": "bf86d647653a6769",
+    "version": "fd81dae8b302db6b",
     "charts": [
-        "Fatal_Rhythm_knot.json",
-        "Fatal_Rhythm_tangle.json",
-        "Fatal_Rhythm_trace.json",
+        "BAD ACCESS (FROM A MOE MAID)_knot.json",
+        "Fatal Rhythm_knot.json",
+        "Fatal Rhythm_tangle.json",
+        "Fatal Rhythm_trace.json",
         "REsPoNsE_knot.json",
         "REsPoNsE_tangle.json",
         "REsPoNsE_trace.json",
@@ -15,7 +16,7 @@
         "doodle_knot.json",
         "doodle_tangle.json",
         "doodle_trace.json",
-        "goodrage_.json",
+        "goodrage.json",
         "inmuking.json",
         "朝焼け_knot.json",
         "朝焼け_tangle.json",
@@ -25,6 +26,7 @@
         "留年確定！高専生_trace.json"
     ],
     "songs": [
+        "Songs/BAD_ACCESS.json",
         "Songs/GOODRAGE.json",
         "Songs/REsPoNsE.json",
         "Songs/Recess_Clash.json",
@@ -38,8 +40,10 @@
     "jackets": [
         "Jackets/asayake.png",
         "Jackets/asayake_old.png",
+        "Jackets/bad_access.png",
         "Jackets/doodle.png",
         "Jackets/fatal_rhythm.png",
+        "Jackets/goodrage.png",
         "Jackets/inmuking.png",
         "Jackets/recess_clash.png",
         "Jackets/response.png",
