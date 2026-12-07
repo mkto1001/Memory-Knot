@@ -1,5 +1,5 @@
 {
-    "version": "095383ea2072f6cb",
+    "version": "edc9481ff40af10b",
     "charts": [
         "BAD ACCESS (FROM A MOE MAID)_knot.json",
         "Fatal Rhythm_knot.json",
@@ -13,6 +13,9 @@
         "Recess Clash_trace.json",
         "Shining_Star_knot.json",
         "Shining_Star_tangle.json",
+        "chroknock_knot.json",
+        "chroknock_tangle.json",
+        "chroknock_trace.json",
         "doodle_knot.json",
         "doodle_tangle.json",
         "doodle_trace.json",
@@ -33,6 +36,7 @@
         "Songs/Recess_Clash.json",
         "Songs/Shining_Star.json",
         "Songs/asayake.json",
+        "Songs/chroknock.json",
         "Songs/doodle.json",
         "Songs/fatal_rhythm.json",
         "Songs/inmuking.json",
@@ -42,6 +46,7 @@
         "Jackets/asayake.png",
         "Jackets/asayake_old.png",
         "Jackets/bad_access.png",
+        "Jackets/chroknock.png",
         "Jackets/doodle.png",
         "Jackets/fatal_rhythm.png",
         "Jackets/goodrage.png",
